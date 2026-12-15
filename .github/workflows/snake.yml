@@ -1,4 +1,4 @@
-name: Generate snake animation
+name: Generate profile art
 
 on:
   schedule:
@@ -24,8 +24,13 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
+            dist/snake.svg?color_snake=#111322&color_dots=#ebedf0,#c7d2fe,#a5b4fc,#818cf8,#5855f6
+            dist/snake-dark.svg?color_snake=#fafafa&color_dots=#1c1e2b,#312e81,#4338ca,#6366f1,#a5b4fc
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate stats svg
+        run: node scripts/stats.mjs "$GITHUB_REPOSITORY_OWNER"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -34,6 +39,6 @@ jobs:
         with:
           target_branch: output
           build_dir: dist
-          commit_message: Update snake animation
+          commit_message: Update profile art
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
