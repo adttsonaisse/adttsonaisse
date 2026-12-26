@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="t" font-family="Inter, -apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif"><title id="t">534 contributions on 83 days in the last year. Main language by public repository: Shell 23, TypeScript 10, JavaScript 8, HTML 3, Blade 2, Dart 2.</title>
+<style>
+.bar{animation:grow .7s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--i)*50ms + 150ms)}
+@keyframes grow{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){.bar{animation:none}}
+</style>
+<rect width="1200" height="400" rx="28" fill="#111322"/>
+<text x="56" y="168" font-size="136" font-weight="700" fill="#fafafa" text-anchor="start">534</text>
+<text x="56" y="216" font-size="26" font-weight="500" fill="#c4c8d4" text-anchor="start">contributions in the last year</text>
+<text x="56" y="312" font-size="44" font-weight="600" fill="#fafafa" text-anchor="start">83</text>
+<text x="56" y="348" font-size="22" font-weight="500" fill="#c4c8d4" text-anchor="start">active days</text>
+<text x="256" y="312" font-size="44" font-weight="600" fill="#fafafa" text-anchor="start">55</text>
+<text x="256" y="348" font-size="22" font-weight="500" fill="#c4c8d4" text-anchor="start">public repositories</text>
+<text x="560" y="78" font-size="24" font-weight="600" fill="#fafafa" text-anchor="start">Public repositories by main language</text>
+<text x="694" y="129.7" font-size="22" font-weight="500" fill="#fafafa" text-anchor="end">Shell</text><path class="bar" style="--i:0;transform-origin:710px 0" fill="#818cf8" d="M710 112h390.4q4 0 4 4v12q0 4-4 4h-390.4z"/><text x="1116.4" y="129.7" font-size="22" font-weight="600" fill="#fafafa" text-anchor="start">23</text>
+<text x="694" y="173.7" font-size="22" font-weight="500" fill="#fafafa" text-anchor="end">TypeScript</text><path class="bar" style="--i:1;transform-origin:710px 0" fill="#818cf8" d="M710 156h167.5q4 0 4 4v12q0 4-4 4h-167.5z"/><text x="893.5" y="173.7" font-size="22" font-weight="600" fill="#fafafa" text-anchor="start">10</text>
+<text x="694" y="217.7" font-size="22" font-weight="500" fill="#fafafa" text-anchor="end">JavaScript</text><path class="bar" style="--i:2;transform-origin:710px 0" fill="#818cf8" d="M710 200h133.2q4 0 4 4v12q0 4-4 4h-133.2z"/><text x="859.2" y="217.7" font-size="22" font-weight="600" fill="#fafafa" text-anchor="start">8</text>
+<text x="694" y="261.7" font-size="22" font-weight="500" fill="#fafafa" text-anchor="end">HTML</text><path class="bar" style="--i:3;transform-origin:710px 0" fill="#818cf8" d="M710 244h47.4q4 0 4 4v12q0 4-4 4h-47.4z"/><text x="773.4" y="261.7" font-size="22" font-weight="600" fill="#fafafa" text-anchor="start">3</text>
+<text x="694" y="305.7" font-size="22" font-weight="500" fill="#fafafa" text-anchor="end">Blade</text><path class="bar" style="--i:4;transform-origin:710px 0" fill="#818cf8" d="M710 288h30.3q4 0 4 4v12q0 4-4 4h-30.3z"/><text x="756.3" y="305.7" font-size="22" font-weight="600" fill="#fafafa" text-anchor="start">2</text>
+<text x="694" y="349.7" font-size="22" font-weight="500" fill="#fafafa" text-anchor="end">Dart</text><path class="bar" style="--i:5;transform-origin:710px 0" fill="#818cf8" d="M710 332h30.3q4 0 4 4v12q0 4-4 4h-30.3z"/><text x="756.3" y="349.7" font-size="22" font-weight="600" fill="#fafafa" text-anchor="start">2</text>
+</svg>
